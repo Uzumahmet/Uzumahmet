@@ -16,7 +16,9 @@
 
 ### Hakkımda
 
-Windows masaüstü araçları, GPU hızlandırmalı yerel görsel işleme uygulamaları, ağ/proxy yardımcı araçları ve modern web uygulamaları geliştiren bir yazılım geliştiricisiyim.
+<a href="https://www.erciyes.edu.tr/" target="_blank"><img src="assets/eru-logo.svg" width="28" align="absmiddle" alt="Erciyes Üniversitesi" /></a> **Erciyes Üniversitesi — Yazılım Mühendisliği** öğrencisiyim.
+
+Windows masaüstü araçları, GPU hızlandırmalı yerel görsel işleme uygulamaları, ağ/proxy yardımcı araçları ve modern web uygulamaları geliştiriyorum.
 
 Genellikle **Python** ile düşük gecikmeli sistem ve otomasyon araçları (`PyWebView`, `ViGEmBus`, `ONNX Runtime GPU`), **TypeScript / JavaScript** tarafında ise **Next.js**, **React**, **Vite** ve **Tailwind CSS** tabanlı web arayüzleri geliştiriyorum.
 
