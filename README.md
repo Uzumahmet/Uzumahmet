@@ -25,7 +25,7 @@ Genellikle **Python** ile düşük gecikmeli sistem ve otomasyon araçları (`Py
 ### Teknoloji ve Araçlar
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,nextjs,react,vite,tailwind,nodejs,firebase,git,github,vscode&theme=dark" alt="Teknolojiler" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,nextjs,react,vite,tailwind,nodejs,firebase,cloudflare,supabase,git,github,vscode&theme=dark" alt="Teknolojiler" />
 </p>
 
 ---
