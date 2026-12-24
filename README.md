@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=180&section=header&text=Ahmet&fontSize=60&fontColor=ffffff&desc=Python%20%7C%20Web%20%7C%20GPU%20%26%20System%20Tools&descAlignY=70" width="100%" />
+  <img src="assets/header.svg" width="100%" alt="Ahmet - Header" />
 </p>
 
 <p align="center">
@@ -61,5 +61,5 @@ Genellikle **Python** ile düşük gecikmeli sistem ve otomasyon araçları (`Py
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=100&section=footer" width="100%" />
+  <img src="assets/footer.svg" width="100%" alt="Footer" />
 </p>
