@@ -49,14 +49,14 @@ Genellikle **Python** ile düşük gecikmeli sistem ve otomasyon araçları (`Py
 
 ### Öne Çıkan Projeler
 
-| Proje | Açıklama | Kullanılan Teknolojiler |
-| :--- | :--- | :--- |
-| <img src="assets/quantum-tools.png" width="24" align="absmiddle" /> [**quantum-tools**](https://github.com/Uzumahmet/quantum-tools) | Yerel çalışan, GPU hızlandırmalı görsel işleme ve iyileştirme aracı (arka plan kaldırma, upscale, yüz iyileştirme, vektörleştirme). | Python, ONNX Runtime GPU (CUDA), rembg, vtracer, PyWebView, Pillow |
-| [**forza-hiz-duyarli-direksiyon**](https://github.com/Uzumahmet/forza-hiz-duyarli-direksiyon) | Yarış oyunları için 250 Hz hız duyarlı sanal Xbox 360 direksiyon ve odak çalmayan mini telemetri HUD'u. | Python, vgamepad (ViGEmBus), pynput, PyWebView |
-| <img src="assets/quantum-proxy.png" width="24" align="absmiddle" /> [**quantum-proxy**](https://github.com/Uzumahmet/quantum-proxy) | Windows için yerel HTTP proxy, reklam engelleme ve OpenVPN yönetim aracı. | Python, PyWebView, OpenVPN |
-| [**keyforge**](https://github.com/Uzumahmet/keyforge) | Makro, tuş atama, profil yönetimi ve sistem tepsisi destekli masaüstü otomasyon aracı. | Python, PyWebView, pystray, Pillow |
-| [**zirvekampus**](https://github.com/Uzumahmet/zirvekampus) | Modern web uygulaması. | TypeScript, Next.js, Tailwind CSS |
-| <img src="assets/berber-bot.png" width="24" align="absmiddle" /> [**berber-bot**](https://github.com/Uzumahmet/berber-bot) | Otomasyon ve randevu botu. | JavaScript, Node.js |
+| Logo | Proje | Açıklama | Kullanılan Teknolojiler |
+| :---: | :--- | :--- | :--- |
+| <img src="assets/quantum-tools.png" width="28" alt="quantum-tools" /> | [**quantum-tools**](https://github.com/Uzumahmet/quantum-tools) | Yerel çalışan, GPU hızlandırmalı görsel işleme ve iyileştirme aracı (arka plan kaldırma, upscale, yüz iyileştirme, vektörleştirme). | Python, ONNX Runtime GPU (CUDA), rembg, vtracer, PyWebView, Pillow |
+| — | [**forza-hiz-duyarli-direksiyon**](https://github.com/Uzumahmet/forza-hiz-duyarli-direksiyon) | Yarış oyunları için 250 Hz hız duyarlı sanal Xbox 360 direksiyon ve odak çalmayan mini telemetri HUD'u. | Python, vgamepad (ViGEmBus), pynput, PyWebView |
+| <img src="assets/quantum-proxy.png" width="28" alt="quantum-proxy" /> | [**quantum-proxy**](https://github.com/Uzumahmet/quantum-proxy) | Windows için yerel HTTP proxy, reklam engelleme ve OpenVPN yönetim aracı. | Python, PyWebView, OpenVPN |
+| — | [**keyforge**](https://github.com/Uzumahmet/keyforge) | Makro, tuş atama, profil yönetimi ve sistem tepsisi destekli masaüstü otomasyon aracı. | Python, PyWebView, pystray, Pillow |
+| — | [**zirvekampus**](https://github.com/Uzumahmet/zirvekampus) | Modern web uygulaması. | TypeScript, Next.js, Tailwind CSS |
+| <img src="assets/berber-bot.png" width="28" alt="berber-bot" /> | [**berber-bot**](https://github.com/Uzumahmet/berber-bot) | Otomasyon ve randevu botu. | JavaScript, Node.js |
 
 ---
 
