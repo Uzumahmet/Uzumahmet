@@ -50,14 +50,6 @@ Genellikle **Python** ile düşük gecikmeli sistem ve otomasyon araçları (`Py
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Uzumahmet&theme=github_dark&hide_border=true" alt="Katkı Serisi" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Uzumahmet&theme=github-compact&hide_border=true&area=true" alt="Katkı Grafiği" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Uzumahmet&theme=gitdimmed&no-frame=true&column=6" alt="GitHub Başarı Kupaları" />
-</p>
-
 ---
 
 <p align="center">
